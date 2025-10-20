@@ -1,1 +1,5 @@
-# CS-300-DSA-Analysis-and-Design
+I built a command-line course planner that loads a course catalog from a file, checks prerequisite relationships, and lets users either list all courses or look up a specific one. When picking data structures, I thought a lot about what would work best: vectors are simple but slow for searches, BSTs can slow down over time, while a hash table gives fast average lookups, which is great for the frequent "find this course" requests I expected.
+
+I ran into some real-world issues, like cleaning up user input, dealing with missing or duplicate records, and making sure the program doesn’t crash from bad input. I also learned the importance of keeping different parts of my code separate: I made sure the loader and validator were distinct from the printing part and kept functions small and focused.
+
+Overall, this project taught me how crucial it is to choose the right data structure for both performance and simplicity. It also shaped my coding style to be more maintainable and adaptable, letting me add features down the line, like showing prerequisite graphs or enabling new queries, without too much hassle.
